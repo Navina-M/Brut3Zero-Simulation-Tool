@@ -1,0 +1,6 @@
+
+ttkbootstrap
+requests
+beautifulsoup4
+paramiko
+reportlab

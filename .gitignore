@@ -1,0 +1,21 @@
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# PyInstaller / Executable build artifacts
+build/
+dist/
+*.spec
+
+
+# Local Reports / Generated CSVs
+*.csv
+ethical_report_*.csv
+
+# Environment and Secrets (if you add them later)
+.env
+venv/
+ENV/
